@@ -8,4 +8,6 @@ services:
       - "5000:5000"
 
     environment:
+      GROCY_URL: ${GROCY_URL:-https://grocy.home}
       GROCY_API_KEY: ${GROCY_API_KEY}
+      GROCY_CA_BUNDLE: ${GROCY_CA_BUNDLE:-}
